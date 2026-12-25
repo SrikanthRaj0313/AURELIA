@@ -1,0 +1,6 @@
+{
+  "name": "AURELIA — Gold-Plated Jewellery",
+  "description": "Indian gold-plated jewellery storefront featuring anti-tarnish 18K and 22K designs, cubic zirconia solitaires, heritage Kundan-style sets, and seamless UPI gateway checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
